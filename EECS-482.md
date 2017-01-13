@@ -18,3 +18,10 @@
 邊浪費資源。
 6. lock，一方茶看牛奶狀況並出門購買時，對方無權進行這個步驟，則確保不會多買。
 7. 把lock移動到查看紙條這個比較簡單的步驟。
+
+## 1/13 Discussion:
+1. GDB : tb
+2. Git : reset commit
+3. Makefile: wildcards, PHONY
+4. static variable: 
+### static
