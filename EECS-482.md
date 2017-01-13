@@ -24,4 +24,3 @@
 2. Git : reset commit
 3. Makefile: wildcards, PHONY
 4. static variable: 
-### static
