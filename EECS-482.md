@@ -28,3 +28,10 @@
 ## 1/18(cont. on synch):
 1. thread-safe thread: lock at the very start.
 2. protect the invariant(在改變資料的時候會有一些破壞資料型態的時刻，比如說，queue是一個串一個，尾端接NULL，但是如果先接上新的尾端，還沒接NULL，這時候資料型態不健全，此時不能讓其他人進來，換言之，如果沒有人能改變資料，就不用lock，因為資料總是健全的).
+3. Trust no one. 任何lock之前確信的事情，一旦unlock之後都不再可靠。
+4. 即便你一確定，馬上伸手去拿lock，拿到的時候，情況還是可能跟上一行不一樣了。
+5. 瞬拿瞬放其實是對的，只是又再次busy waiting.
+6. sloth wake up: 再叫別人叫我之前，別人已經先收信過了。
+7. condition variables. 以前lock是先搶先贏，現在不是了。
+8. wait() 因為裡面有unlock，在離開前還是要維持資料的健全性。
+9. 即便才剛被叫醒，還是要再確認要不要再回去睡。
