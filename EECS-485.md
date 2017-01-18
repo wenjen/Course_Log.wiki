@@ -1,4 +1,4 @@
-## 1/12 Dynamic page
+## 1/12 (Dynamic page):
 1. Markup language: html, markdown(Hack MD, what your are currently looking at)
 2. XML(extrnsible markup language): no standard.
 3. DOM: hierarchy structure of document.
@@ -9,5 +9,5 @@
 8. Model View Controller: view~output, controller ~ input, model ~ inner calculation.
 9. Object-Relational Mapping: encapsulate model
 
-## 1/17 Session:
+## 1/17 (Session):
 1. Explain why your shopping cart stays full.
