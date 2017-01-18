@@ -25,5 +25,6 @@
 3. Makefile: wildcards, PHONY
 4. static variable: 
 
-## 1/18:
-1.
+## 1/18(cont. on synch):
+1. thread-safe thread: lock at the very start.
+2. protect the invariant(在改變資料的時候會有一些破壞資料型態的時刻，比如說，queue是一個串一個，尾端接NULL，但是如果先接上新的尾端，還沒接NULL，這時候資料型態不健全，此時不能讓其他人進來，換言之，如果沒有人能改變資料，就不用lock，因為資料總是健全的).
