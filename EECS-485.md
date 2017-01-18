@@ -8,3 +8,6 @@
 7. Node.js
 8. Model View Controller: view~output, controller ~ input, model ~ inner calculation.
 9. Object-Relational Mapping: encapsulate model
+
+## 1/17 Session:
+1. Explain why your shopping cart stays full.
