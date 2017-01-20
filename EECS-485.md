@@ -28,4 +28,5 @@
 ### control: the forms
 
 4. Process v.s. thread: 
-### process
+5. pros and cons of storing session info in cookie, local variables and databases.
+
