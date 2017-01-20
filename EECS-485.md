@@ -17,3 +17,9 @@
 5. cookies: small files that the client send to the server every time. Therefore, we should store as little data in cookie as possible.
 6. Third party cookie.
 7. fingerprinting: 一些無關緊要的基本資訊，可以判定使用者常用的電腦。
+
+## 1/20 Discussion:
+1. Different parts of an URL.
+2. Dynamic pages and sandboxing.
+3. MVC and their parts: 
+#model: the database
