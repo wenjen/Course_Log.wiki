@@ -23,9 +23,9 @@
 2. Dynamic pages and sandboxing.
 3. MVC and their parts: 
 
-model: the database
-view: the html that renders the whole page.
-control: the forms
+* model: the database
+* view: the html that renders the whole page.
+* control: the forms
 
 4. Process v.s. thread: 
 5. pros and cons of storing session info in cookie, local variables and databases.
