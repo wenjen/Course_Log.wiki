@@ -23,4 +23,9 @@
 2. Dynamic pages and sandboxing.
 3. MVC and their parts: 
 
-# model: the database
+### model: the database
+### view: the html that renders the whole page.
+### control: the forms
+
+4. Process v.s. thread: 
+### process
