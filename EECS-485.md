@@ -11,3 +11,9 @@
 
 ## 1/17 (Session):
 1. Explain why your shopping cart stays full.
+2. HTTP is stateless. We chose to do so for simplicity. We implement the session in the application layer instead. The session state is store in the session variables.
+3. When should a session be over? logout? expired?
+4. One way to do so is to encode the session in URL. However, the URL could be bookmarked or shared, while the link is obsolete.
+5. cookies: small files that the client send to the server every time. Therefore, we should store as little data in cookie as possible.
+6. Third party cookie.
+7. fingerprinting: 一些無關緊要的基本資訊，可以判定使用者常用的電腦。
