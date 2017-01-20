@@ -22,4 +22,4 @@
 1. Different parts of an URL.
 2. Dynamic pages and sandboxing.
 3. MVC and their parts: 
-#model: the database
+# model: the database
