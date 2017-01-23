@@ -35,3 +35,8 @@
 7. condition variables. 以前lock是先搶先贏，現在不是了。
 8. wait() 因為裡面有unlock，在離開前還是要維持資料的健全性。
 9. 即便才剛被叫醒，還是要再確認要不要再回去睡。
+
+## 1/23(Monitor, design flow for)
+1. Mesa vs Hoare.
+3. 不同等級的lock，在讀寫的case裡面，在APP眼中，readerstart(),writerStart()是lock，但其實，在start裡面，已經unlock了。
+4. broadcast，因為閱讀可以同時進行，所以
