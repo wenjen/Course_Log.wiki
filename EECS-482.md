@@ -36,7 +36,20 @@
 8. wait() 因為裡面有unlock，在離開前還是要維持資料的健全性。
 9. 即便才剛被叫醒，還是要再確認要不要再回去睡。
 
-## 1/23(Monitor, design flow for)
+## 1/23(Monitor, design flow)
 1. Mesa vs Hoare.
 3. 不同等級的lock，在讀寫的case裡面，在APP眼中，readerstart(),writerStart()是lock，但其實，在start裡面，已經unlock了。
-4. broadcast，因為閱讀可以同時進行，所以
+4. broadcast，因為閱讀可以同時進行，所以broadcast 是不錯的
+5. 有時候為了簡單性，不壓榨最後一絲效能
+
+## 1/25(Cont. on monitors. semaphores)
+1. starvation, even in fair game.
+2. semaphores: one primitive for both types. 非負計數器
+3. mutex: binary semaphore: 設1打0
+4. smeaphore實例：thread不能超過核心數
+5. 可以實作A等B
+6. 回到可樂機，核心就是要保護(non thread safe method)
+7. 要設上界，就屬電洞吧
+8. 在用mutex實作的時候，如果signal 和 sleep 同時發生，會一睡不起，但是semaphore因為可以一直去查看，現在是0，等下就不是0了，就起床了，這是因為semaphore有state.
+
+
