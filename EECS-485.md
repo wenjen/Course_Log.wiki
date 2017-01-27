@@ -26,7 +26,22 @@
 * model: the database
 * view: the html that renders the whole page.
 * control: the forms
-
 4. Process v.s. thread: 
 5. pros and cons of storing session info in cookie, local variables and databases.
+## 1/24 (encryption):
+1. symmetric(1 key)
+2. asymmetric(2 key)
+3. hash(0 key)
+
+## 1/26 (security):
+
+1. Man in the middle
+2. replay attack(even if it's perfectly encrypted)
+3. credibility level of veriSign
+4. sign only the hash(integrity of file)
+5. breaking sandox.
+6. sybil: actually create new account.
+7. 公開當下安全，但是之後就不安全了（IMDB在資料洩出之後創立）
+8. K annoymity(但是對方可能有背景知識)
+
 
