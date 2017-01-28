@@ -52,4 +52,7 @@
 7. 要設上界，就屬電洞吧
 8. 在用mutex實作的時候，如果signal 和 sleep 同時發生，會一睡不起，但是semaphore因為可以一直去查看，現在是0，等下就不是0了，就起床了，這是因為semaphore有state.
 
+## 1/27 Discussion:
+1. 所有等待中的人都可以輪到
+2. resource handoff
 
