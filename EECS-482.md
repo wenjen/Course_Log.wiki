@@ -49,10 +49,8 @@
 4. smeaphore實例：thread不能超過核心數
 5. 可以實作A等B
 6. 回到可樂機，核心就是要保護(non thread safe method)
-7. 要設上界，就屬電洞吧
+7. 要設上界，就算 電洞吧
 8. 在用mutex實作的時候，如果signal 和 sleep 同時發生，會一睡不起，但是semaphore因為可以一直去查看，現在是0，等下就不是0了，就起床了，這是因為semaphore有state.
-
-## 1/27 Discussion:
-1. 所有等待中的人都可以輪到
-2. resource handoff
+9. 粗暴的一對一轉換，自己down等別人up你
+10. local 沒有結束，所以local 沒有銷毀，還比new 快.
 
