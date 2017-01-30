@@ -57,5 +57,10 @@
 ## 1/30（impl）
 1. 創造新線程，並且執行，但是可能有人有執行的條件
 2. 那就有人可以跑，有人要等，但是即便條件成立，也不見得有CPU可以跑
-3. 於是，即便可以跑，也只是進入等待執行，等候別人叫他來跑。
+3. 於是，即便可以跑，也只是進入等待執行，等候別人叫他來跑。blocked, ready
 4. 要知道自己被阻擋，也要跑了才知道。
+5. 切換程式之間，只儲存program counter, stack pointer.
+6. internal event: thread 自身參與的事物（lock,wait,cout,yield）
+7. external event: 防止thread 自嗨太久的外部指令（interrupt）(it's a hardware event).
+8. 沒有待辦事項，cpu會進入low power mode.
+9. 
