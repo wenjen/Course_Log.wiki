@@ -63,4 +63,10 @@
 6. internal event: thread 自身參與的事物（lock,wait,cout,yield）
 7. external event: 防止thread 自嗨太久的外部指令（interrupt）(it's a hardware event).
 8. 沒有待辦事項，cpu會進入low power mode.
-9. 
+
+## 2/1 (lock impl)
+1. 實作atomic步驟，其實就是disable interrupt
+2. 但是，你在等待的時候，還是要釋放interrupts權
+3. handoff:為了效率，以及人人有機會輪到
+4. 換到新thread之前，不能enable interrupt，但是換到的時候，一定要可以interrupt，不然使用者code爛掉就出不來。
+### invariant 是由轉換前後兩條線一起完成的
