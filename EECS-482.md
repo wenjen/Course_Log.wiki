@@ -69,4 +69,7 @@
 2. 但是，你在等待的時候，還是要釋放interrupts權
 3. handoff:為了效率，以及人人有機會輪到
 4. 換到新thread之前，不能enable interrupt，但是換到的時候，一定要可以interrupt，不然使用者code爛掉就出不來。
+
 ### invariant 是由轉換前後兩條線一起完成的
+
+5. guard: 換到別人還比較沒效率，就在那邊空轉幾圈就好了。
