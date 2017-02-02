@@ -44,4 +44,13 @@
 7. 公開當下安全，但是之後就不安全了（IMDB在資料洩出之後創立）
 8. K annoymity(但是對方可能有背景知識)
 
-
+## 2/2 (JS)
+1. prototype.
+2. 可以中途增加某個instance的成員(同python)
+3. b.__proto__===c.__proto__:true
+4. Object.prototype:萬物的基礎
+5. 差別繼承
+6. DOM: tree of HTML elements
+7. html initialize the DOM, JS changes it.
+8. 可能JS跑完了HTML還沒寄到，
+9. 早期，一旦送完邀請，伺服器響應完了，他就不理你了。
