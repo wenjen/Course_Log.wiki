@@ -73,3 +73,7 @@
 ### invariant 是由轉換前後兩條線一起完成的
 
 5. guard: 換到別人還比較沒效率，就在那邊空轉幾圈就好了。
+
+## 2/3 Discussion(impl, pointer to implementation)
+1. abstract out the implemetation
+2. After changing, just compile the impl.o ,not need to compile cat.o
