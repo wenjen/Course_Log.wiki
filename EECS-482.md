@@ -77,3 +77,15 @@
 ## 2/3 Discussion(impl, pointer to implementation)
 1. abstract out the implemetation
 2. After changing, just compile the impl.o ,not need to compile cat.o
+
+## 2/6 Deadlock:
+1. wait for graph.
+2. ignore, detect and fix, prevent.
+3. 最常見的是ignore，因為被鎖住的人不佔資源，就直接無視，是使用者的責任。
+4. detect and fix，kill another philosopher, but the state would be left bad. Database can rollback easily, but OS cannot undo things done. 
+5. CPU should not be preemptable, but when interrupt is enabled, it is.
+6. 解決deadlock，不見得解決starvation，deadlock \in starvation
+7. prevent: 取資源有順序，沒取到第一資源者，就直接啥事都沒做
+8. deadlock成因：資源有限，資源收不回，資源不全者無法做事，
+9. banker: 剩下的錢至少可以滿足一個人，而他完成之後，剩下的錢還是足夠某人，一直到所有人都總有一天可以完成。
+10.我能保守估計，但是所有人都保守估計，銀行誰也不借。
