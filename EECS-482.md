@@ -89,3 +89,12 @@
 8. deadlock成因：資源有限，資源收不回，資源不全者無法做事，
 9. banker: 剩下的錢至少可以滿足一個人，而他完成之後，剩下的錢還是足夠某人，一直到所有人都總有一天可以完成。
 10.我能保守估計，但是所有人都保守估計，銀行誰也不借。
+
+## 2/8 scheduling
+1. throughput v.s. response time.
+2. FCFS, Round robin, STCF
+3. FCFS比ROUND ROBIN response time差
+4. priority, proportional share(預約部分)
+5. EDF （worst case）
+
+# Midterm
