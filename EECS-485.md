@@ -54,3 +54,9 @@
 7. html initialize the DOM, JS changes it.
 8. 可能JS跑完了HTML還沒寄到，
 9. 早期，一旦送完邀請，伺服器響應完了，他就不理你了。
+
+## 2/7 (AJAX):
+1. stack, heap, and message queue
+2. server-side-> RESTful -> RESTless
+3. async-> affect send
+4. JQuery
