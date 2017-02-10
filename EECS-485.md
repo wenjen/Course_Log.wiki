@@ -60,3 +60,23 @@
 2. server-side-> RESTful -> RESTless
 3. async-> affect send
 4. JQuery
+
+## 2/9 Networking
+1. network/web
+2.TCP guarantee sending, create a abstraction of circuit switch, unlike IP射後不理
+3. UDP, thin wrapping over IP.
+4. DHCP : allocate 
+5. host:port, port is virtual
+6. HTTP: server v.s. client   TCP: client v.s. client
+7. TCP是把所有的選擇，所有的複雜，都推給使用者，網路本身，只要盡量加快就好。
+8. stop and wait
+9. receive window:剩餘的空間，接到資料
+10. congestion -> lost or delayed data -> lot of retransmission -> more congestion. 
+11. 解決congestion的概念，跟解決丟包一樣，被歸類為使用者端的責任。
+12.觀測網路
+13. 早期的TCP認為一旦一直丟包，就是壅塞，但是wifi顛覆此想法。
+14. congestion window是sender猜測的大小
+15. 媽的也太像追女生了吧，網路永遠不跟你講發生什麼事，只能一編猜測，一邊在樂觀與悲觀徘徊。
+16. 兩個窗戶
+17. 一開始探測期太長，slow start.
+18. HTTP/1.1
