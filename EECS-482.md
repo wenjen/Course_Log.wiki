@@ -98,3 +98,9 @@
 5. EDF （worst case）
 
 # Midterm
+
+## 2/13 memory
+1. 
+2. check 在C做太貴了，因為C太底層太快
+3.
+4. paging：每一格一樣大，就會避免external fragmentation（越切越碎）
