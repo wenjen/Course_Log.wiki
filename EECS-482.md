@@ -102,5 +102,5 @@
 ## 2/13 memory
 1. 
 2. check 在C做太貴了，因為C太底層太快
-3.
+3. seg table通常只會讓OS修改
 4. paging：每一格一樣大，就會避免external fragmentation（越切越碎）
