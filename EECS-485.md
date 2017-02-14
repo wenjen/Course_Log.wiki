@@ -80,3 +80,8 @@
 16. 兩個窗戶
 17. 一開始探測期太長，slow start.
 18. HTTP/1.1
+
+## 2/14 Girlfriend file system 
+1. files are chunks
+2. consistent: 不同複製修改的順序是固定的
+3. defined:修改是atomic，但順序不管
