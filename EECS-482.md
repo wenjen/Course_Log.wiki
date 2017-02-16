@@ -106,3 +106,5 @@
 4. paging：每一格一樣大，就會避免external fragmentation（越切越碎）
 5. context switch的時候，只要修改page table的 指標
 6. page 可以實，可以虛，如果是虛的，就去virtual memory找，然後把虛轉實，若沒空位，
+## 2/15 page
+
