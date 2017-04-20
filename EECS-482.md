@@ -100,11 +100,17 @@
 # Midterm
 
 ## 2/13 memory
-1. 
-2. check 在C做太貴了，因為C太底層太快
-3. seg table通常只會讓OS修改
-4. paging：每一格一樣大，就會避免external fragmentation（越切越碎）
-5. context switch的時候，只要修改page table的 指標
-6. page 可以實，可以虛，如果是虛的，就去virtual memory找，然後把虛轉實，若沒空位，
-## 2/15 page
+1. 虛擬化加大，加保護，彼此獨立
+2. 單線程（全換）->多線程
+3. linker loader，動態換算， 不安全
+4. 在組織語言中，不能任意進入一個pointer，因此檢查比較方便
+5.  乾脆動態給
+6. base and bound: 無法加大，區段化，不易分享
+7. segmentation: process has multiple segs 
+8. paging
+9. TLB 
+10. proj3...
+11. Thrashing
 
+3/8 
+disk : multi-level indexed files
