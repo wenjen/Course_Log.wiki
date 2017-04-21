@@ -114,3 +114,12 @@
 
 3/8 
 disk : multi-level indexed files
+3/22
+transaction models:
+1. logging
+2. journaling
+3. log-structured.  
+
+4/3 dist sys
+1. race condition. 
+2. lamport clock 
