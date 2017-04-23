@@ -85,3 +85,5 @@
 1. files are chunks
 2. consistent: 不同複製修改的順序是固定的
 3. defined:修改是atomic，但順序不管
+
+## Map reduce
